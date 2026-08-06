@@ -137,7 +137,7 @@ This project was created purely for educational and portfolio purposes.
 
 GitHub: https://github.com/manishraj9
 
-LinkedIn: *(Add your LinkedIn profile here)*
+
 
 ---
 
