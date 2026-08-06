@@ -458,6 +458,18 @@ body {
   background: var(--gold);
   animation: load-fill 2s ease forwards;
 }
+.music-btn{
+    background: rgba(0,0,0,.45);
+    color:#d4af37;
+    ...
+}
+
+.music-btn:hover{
+    background:#d4af37;
+    color:#111;
+}
+
+export default Hero
 
 @keyframes load-fill {
   from { width: 0; }
