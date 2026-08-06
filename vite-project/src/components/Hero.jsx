@@ -307,21 +307,10 @@ const Hero = () => {
   </ul>
 
 <button
+  className="music-btn"
   onClick={toggleMusic}
-  style={{
-    position: "fixed",
-    top: "20px",
-    right: "20px",
-    zIndex: 99999,
-    background: "red",
-    color: "white",
-    padding: "15px 25px",
-    border: "none",
-    borderRadius: "8px",
-    cursor: "pointer"
-  }}
 >
-  TEST MUSIC
+  {isPlaying ? "🔇 Stop Theme" : "🎵 Play Theme"}
 </button>
 </nav>
 
