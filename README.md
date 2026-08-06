@@ -6,7 +6,7 @@ A cinematic and interactive **Game of Thrones** inspired landing page built usin
 
 ## 🌐 Live Demo
 
-https://your-vercel-link.vercel.app/
+https://got-git-main-manishraj-aryan.vercel.app/
 
 ---
 
