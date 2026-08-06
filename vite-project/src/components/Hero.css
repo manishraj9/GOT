@@ -459,22 +459,29 @@ body {
   animation: load-fill 2s ease forwards;
 }
 .music-btn{
-    background: rgba(0,0,0,.45);
+    position: fixed;
+    top: 25px;
+    right: 35px;
+    z-index: 9999;
+
+    background: rgba(20,20,20,.75);
     color:#d4af37;
     border:1px solid #d4af37;
-    padding:10px 18px;
+
+    padding:12px 22px;
     border-radius:30px;
+
     cursor:pointer;
-    font-size:14px;
+    font-size:15px;
+    letter-spacing:1px;
     transition:.3s;
-    font-family:inherit;
 }
 
 .music-btn:hover{
     background:#d4af37;
     color:#111;
+    transform:translateY(-2px);
 }
-
 
 
 @keyframes load-fill {
