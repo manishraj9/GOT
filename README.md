@@ -14,11 +14,13 @@ https://got-git-main-manishraj-aryan.vercel.app/
 
 ## Hero Section
 
-> Add a screenshot of the homepage here.
+<img width="957" height="413" alt="image" src="https://github.com/user-attachments/assets/70fb154d-5310-45db-9c65-4de0052ecacf" />
+
 
 ## Scroll Animation
 
-> Add a screenshot showing the scroll-driven chapter transition.
+<img width="959" height="412" alt="image" src="https://github.com/user-attachments/assets/d32cb5cb-6a9c-4c37-9911-9196e7778a9d" />
+
 
 ---
 
