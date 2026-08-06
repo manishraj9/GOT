@@ -306,7 +306,7 @@ const Hero = () => {
     ))}
   </ul>
 
- <button
+<button
   onClick={toggleMusic}
   style={{
     position: "fixed",
@@ -315,8 +315,10 @@ const Hero = () => {
     zIndex: 99999,
     background: "red",
     color: "white",
-    padding: "12px 20px",
-    fontSize: "18px"
+    padding: "15px 25px",
+    border: "none",
+    borderRadius: "8px",
+    cursor: "pointer"
   }}
 >
   TEST MUSIC
