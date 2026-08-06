@@ -79,6 +79,8 @@ const Hero = () => {
 
   const [activeChapter, setActiveChapter] = useState(0)
   const [videoReady, setVideoReady]       = useState(false)
+  const audioRef = useRef(null)
+  const [isPlaying, setIsPlaying] = useState(false)
 
   // ─── Chapter transition ───────────────────────────────────────────────────
   const prevChapter = useRef(-1)
@@ -227,6 +229,17 @@ const Hero = () => {
     }
   // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [videoReady])
+  const toggleMusic = () => {
+  if (!audioRef.current) return;
+
+  if (audioRef.current.paused) {
+    audioRef.current.play();
+    setIsPlaying(true);
+  } else {
+    audioRef.current.pause();
+    setIsPlaying(false);
+  }
+};
 
   // ─── Render ───────────────────────────────────────────────────────────────
   return (
@@ -259,6 +272,11 @@ const Hero = () => {
             muted
             preload="auto"
           />
+          <audio
+  ref={audioRef}
+  src="/audio/got-theme.m4a"
+  loop
+/>
 
           {/* Layers */}
           <div ref={vignetteRef} className="got-vignette" />
@@ -277,14 +295,24 @@ const Hero = () => {
           ))}
 
           {/* Nav */}
-          <nav className="got-nav">
-            <div className="got-nav-logo">Game of Thrones</div>
-            <ul className="got-nav-links">
-              {['The World','Characters','Houses','History'].map(l => (
-                <li key={l}><a href="#0">{l}</a></li>
-              ))}
-            </ul>
-          </nav>
+         <nav className="got-nav">
+  <div className="got-nav-logo">Game of Thrones</div>
+
+  <ul className="got-nav-links">
+    {['The World', 'Characters', 'Houses', 'History'].map((l) => (
+      <li key={l}>
+        <a href="#0">{l}</a>
+      </li>
+    ))}
+  </ul>
+
+  <button
+    className="music-btn"
+    onClick={toggleMusic}
+  >
+    {isPlaying ? "🔇 Mute" : "🎵 Theme"}
+  </button>
+</nav>
 
           {/* Rune bar */}
           <div ref={runeBarRef} className="got-rune-bar">
@@ -339,6 +367,22 @@ const Hero = () => {
       </div>{/* /container */}
     </>
   )
+}
+.music-btn{
+    background: rgba(0,0,0,.45);
+    color:#d4af37;
+    border:1px solid #d4af37;
+    padding:10px 18px;
+    border-radius:30px;
+    cursor:pointer;
+    font-size:14px;
+    transition:.3s;
+    font-family:inherit;
+}
+
+.music-btn:hover{
+    background:#d4af37;
+    color:#111;
 }
 
 export default Hero
