@@ -368,21 +368,5 @@ const Hero = () => {
     </>
   )
 }
-.music-btn{
-    background: rgba(0,0,0,.45);
-    color:#d4af37;
-    border:1px solid #d4af37;
-    padding:10px 18px;
-    border-radius:30px;
-    cursor:pointer;
-    font-size:14px;
-    transition:.3s;
-    font-family:inherit;
-}
-
-.music-btn:hover{
-    background:#d4af37;
-    color:#111;
-}
 
 export default Hero
